@@ -1,0 +1,163 @@
+body {
+  background-color: #0a1623; /* Azul oscuro / negro azulado */
+  color: #01b8c5; /* Azul claro */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #050d16;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.logo {
+  width: 140px;
+  height: 90px;
+  margin-right: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+section {
+  padding: 40px 20px;
+  border-bottom: 1px solid #003a44;
+}
+
+.carousel {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 0;
+}
+
+.carousel img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border: 2px solid #01b8c5;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+
+.carousel img:hover {
+  transform: scale(1.05);
+}
+
+/* BANNER CON IMAGEN DE FONDO - INGNOVA */
+.ingnova-banner {
+  background-color: #1f7a8a;
+  padding: 140px 20px;
+  text-align: center;
+  color: white;
+}
+
+.ingnova-banner-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.ingnova-banner-title {
+  font-size: 2.5em;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* BOTONES PERSONALIZADOS */
+.ingnova-btn {
+  display: inline-block;
+  padding: 14px 40px;
+  font-weight: bold;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: 0.3s;
+  font-size: 1em;
+}
+
+.ingnova-btn.blanco {
+  background-color: white;
+  color: #002244;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.ingnova-btn.blanco:hover {
+  background-color: #e0e0e0;
+}
+
+.ingnova-btn.azul {
+  background-color: #01b8c5;
+  color: rgb(0, 0, 0);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.ingnova-btn.azul:hover {
+  background-color: #004488;
+}
+
+/* TARJETA DE PROYECTOS */
+.ingnova-proyectos {
+  background-color: #0a1623;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.ingnova-card {
+  background-color: #0d1d2e;
+  max-width: 800px;
+  width: 100%;
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px #01b8c5;
+}
+
+.ingnova-card-title {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.ingnova-card-texto {
+  font-size: 1.1em;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.footer {
+  background-color: #050d16;
+  color: #01b8c5;
+  text-align: center;
+  padding: 20px 10px;
+  border-top: 1px solid #01b8c5;
+  margin-top: 60px;
+}
+
+.footer-content p {
+  margin: 5px 0;
+  font-size: 0.9em;
+}
+
+.footer a {
+  color: #01b8c5;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
